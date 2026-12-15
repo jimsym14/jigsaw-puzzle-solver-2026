@@ -35,4 +35,6 @@ python gui.py                               # simple desktop GUI
 
 Results are saved in `results/<image>/`, one folder per stage.
 
+Replay the recorded I2 reconstruction in the [interactive browser demo](demo/). The demo uses the actual Stage 1 shuffled output and Stage 3 solver result.
+
 The full write-up (in Greek) is in [report/report.pdf](report/report.pdf).

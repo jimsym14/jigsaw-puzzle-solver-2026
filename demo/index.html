@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Jigsaw solver · I2 reconstruction</title>
+  <link rel="stylesheet" href="jigsaw.css">
+</head>
+<body>
+  <main>
+    <header><a href="../">← Lost in Pieces</a><p>RECORDED SOLVER OUTPUT · I2</p><h1>From shuffle<br>to solution.</h1><p class="intro">Twelve rotated tiles from the actual Stage 1 output move into the arrangement saved by Stage 3.</p></header>
+    <section aria-label="Replay the I2 jigsaw reconstruction">
+      <div class="board" id="board" role="img" aria-label="Twelve shuffled tiles move into the solver's recorded solution">
+        <img class="solution" src="../results/I2/Stage_3_Solving/solved_puzzle.jpg" alt="Completed I2 puzzle">
+        <div class="pieces" id="pieces" aria-hidden="true"></div>
+      </div>
+      <div class="controls"><span id="status" aria-live="polite">I2 · 3 × 4 · 12 shuffled pieces</span><button id="replay" type="button">Replay solve <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <footer><span>12 / 12 placed · 12 / 12 rotations · 100% neighbours</span><a href="../">View solver source</a></footer>
+  </main>
+  <script src="jigsaw.js"></script>
+</body>
+</html>
